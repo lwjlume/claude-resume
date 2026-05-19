@@ -39,8 +39,8 @@ if [ -f "$CLAUDE_FILE" ]; then
         echo ""
         echo "  | Keywords | Action |"
         echo "  |----------|--------|"
-        echo "  | archive / save progress | Run /claude-check, update PROGRESS.md / HANDOVER.md / CHANGELOG.md |"
-        echo "  | resume / restore context | Run /claude-resume — read all project docs, generate summary |"
+        echo "  | archive / save progress / 存档 | Run /claude-check, update PROGRESS.md / HANDOVER.md / CHANGELOG.md |"
+        echo "  | resume / restore context / 回档 | Run /claude-resume — read all project docs, generate summary |"
         echo ""
         read -rp "    Append to CLAUDE.md? [y/N] " yn
         if [[ "$yn" =~ ^[Yy] ]]; then
@@ -50,8 +50,8 @@ if [ -f "$CLAUDE_FILE" ]; then
                 echo ""
                 echo "| Keywords | Action |"
                 echo "|----------|--------|"
-                echo "| archive / save progress | Run /claude-check, update PROGRESS.md / HANDOVER.md / CHANGELOG.md |"
-                echo "| resume / restore context | Run /claude-resume — read all project docs, generate summary |"
+                echo "| archive / save progress / 存档 | Run /claude-check, update PROGRESS.md / HANDOVER.md / CHANGELOG.md |"
+                echo "| resume / restore context / 回档 | Run /claude-resume — read all project docs, generate summary |"
             } >> "$CLAUDE_FILE"
             echo "==> Appended to $CLAUDE_FILE"
         fi

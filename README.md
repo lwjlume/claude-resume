@@ -12,11 +12,11 @@ Never lose track of where you left off. `claude-resume` is a lightweight skill f
 
 ## Key Commands
 
-| Command | What it does |
-|---------|-------------|
-| `/claude-resume` | Restore project context (reads PROGRESS.md, CODE_MAP.md, HANDOVER.md, CHANGELOG.md, summarizes state) |
-| `/claude-check` | End-of-session: auto-scan file tree, update CODE_MAP, sync CHANGELOG and HANDOVER |
-| `/claude-init` | Initialize project docs from templates |
+| Command | What it does | aka |
+|---------|-------------|-----|
+| `/claude-check` | **Archive end-of-session.** Auto-scan file tree, update CODE_MAP, sync CHANGELOG and HANDOVER | "存档" |
+| `/claude-resume` | **Restore project context.** Read all docs and summarize state — pick up where you left off | "回档" |
+| `/claude-init` | Initialize project docs from templates | — |
 
 ## How It Works
 
@@ -53,18 +53,18 @@ cp claude-resume/skills/project-workflow.md ~/.claude/skills/
 
 ### Optional: add keyword shortcuts to CLAUDE.md
 
-Add to your `~/.claude/CLAUDE.md`:
+Add to your `~/.claude/CLAUDE.md` to trigger commands with simple words:
 
 ```markdown
 ## Shortcut keywords
 
-| 关键词 | 执行动作 |
-|--------|---------|
-| archive / save progress | Run `/claude-check`, update PROGRESS.md / HANDOVER.md / CHANGELOG.md |
-| resume / restore context | Run `/claude-resume` — read all project docs and generate state summary |
+| Keywords | Triggered command |
+|----------|------------------|
+| archive / save progress / 存档 | Run `/claude-check`, update PROGRESS.md / HANDOVER.md / CHANGELOG.md |
+| resume / restore context / 回档 | Run `/claude-resume` — read all project docs and generate state summary |
 ```
 
-You can customize the keywords to anything you prefer.
+You can customize the keywords to anything you prefer — the table just maps your words to commands.
 
 ## Usage
 
