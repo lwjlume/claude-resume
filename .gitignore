@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.bak
+.env*
+.claude/settings.local.json
+.workflow-private/
+项目历史/
+*.db*
+*.jsonl
+*.zip
